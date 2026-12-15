@@ -1,0 +1,11 @@
+project: savantenvs/OpenCPN
+target: catalog
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/catalog/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_catalog
+    libfuzzer: true
+    timeout: 5

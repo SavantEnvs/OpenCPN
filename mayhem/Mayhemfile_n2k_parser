@@ -1,0 +1,11 @@
+project: savantenvs/OpenCPN
+target: n2k_parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/n2k_parser/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_n2k_parser
+    libfuzzer: true
+    timeout: 5

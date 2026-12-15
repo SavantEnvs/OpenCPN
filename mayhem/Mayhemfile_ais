@@ -1,0 +1,11 @@
+project: savantenvs/OpenCPN
+target: ais
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ais/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_ais
+    libfuzzer: true
+    timeout: 5

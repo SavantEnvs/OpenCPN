@@ -1,0 +1,11 @@
+project: savantenvs/OpenCPN
+target: mdns_service
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mdns_service/testsuite
+
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_mdns_service
+    libfuzzer: true
+    timeout: 5

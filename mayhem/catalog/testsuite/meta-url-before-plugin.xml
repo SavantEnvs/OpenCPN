@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <version>0.0.1</version>
+  <meta-url>https://example.invalid/plugin.xml</meta-url>
+  <plugin version="1">
+    <name>radar_pi</name>
+    <version>5.5.0</version>
+  </plugin>
+</plugins>

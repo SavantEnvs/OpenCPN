@@ -1,0 +1,5 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git, minus local
+# build outputs (mayhem/build.sh writes build-fuzz/ and build-test/).
+build-fuzz/
+build-test/
+**/*.o

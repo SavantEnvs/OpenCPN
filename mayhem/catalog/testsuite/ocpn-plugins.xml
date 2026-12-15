@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <version>0.0.1</version>
+  <date>2024-05-01 12:00</date>
+  <plugin version="1">
+    <name> radar_pi </name>
+    <version>5.5.0</version>
+    <release>0</release>
+    <summary>Radar overlay</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Radar team</author>
+    <source>https://github.com/opencpn-radar-pi/radar_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/radarPI.html</info-url>
+    <description>Show radar data on the chart.</description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://example.invalid/radar_pi-5.5.0-debian-x86_64.tar.gz</tarball-url>
+    <target-checksum>0123456789abcdef</target-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>weather_routing_pi</name>
+    <version>1.13.8</version>
+    <release>1</release>
+    <api-version>1.16</api-version>
+    <open-source>true</open-source>
+    <is-imported>no</is-imported>
+    <target>msvc</target>
+    <target-version>10</target-version>
+    <tarball-url>https://example.invalid/wr.tar.gz</tarball-url>
+  </plugin>
+  <meta-url>https://example.invalid/more.xml</meta-url>
+  <plugin version="1">
+    <name>shipdriver</name>
+    <version>3.0</version>
+    <meta-url>https://example.invalid/shipdriver.xml</meta-url>
+  </plugin>
+</plugins>

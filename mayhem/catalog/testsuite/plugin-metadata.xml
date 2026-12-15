@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin version="1">
+  <name>oesenc</name>
+  <version>4.2.18</version>
+  <release>0</release>
+  <summary>oeSENC charts</summary>
+  <api-version>1.16</api-version>
+  <open-source>no</open-source>
+  <target>flatpak</target>
+  <target-version>22.08</target-version>
+  <target-arch>x86_64</target-arch>
+</plugin>
